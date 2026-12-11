@@ -1,6 +1,6 @@
 # Pruebas de validación en arquitectura de software
 
-Proyecto de laboratorio para ISWZ2202. Requiere JDK 17 o posterior, Maven 3.9 y acceso a Maven Central para descargar dependencias. Para PostgreSQL se requiere Docker en ejecución con contenedores Linux.
+Trabajo en Clase. Requiere JDK 17 o posterior, Maven 3.9 y acceso a Maven Central para descargar dependencias. Para PostgreSQL se requiere Docker en ejecución con contenedores Linux.
 
 Abre la carpeta que contiene `pom.xml` en IntelliJ como proyecto Maven. Ejecuta estos comandos desde esa carpeta.
 
